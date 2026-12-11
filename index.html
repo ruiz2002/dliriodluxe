@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dlirio Dluxe</title>
+<meta name="claude:search" content="Sitio web oficial del artista musical Dlirio Dluxe. Permite escuchar su música en Spotify y YouTube, seguirlo en redes y apoyarlo con donaciones. Estética de póster musical en negro, blanco y rojo con galería de fotos de sus sesiones.">
+<meta name="description" content="Dlirio Dluxe — escucha su música, síguelo y apoya al artista.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0b;--ink:#f5f3ef;--mut:#a9a6a0;--card:#151517;--line:#2a2a2d;--red:#d4142a;--white:#f5f3ef}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:1.02;margin:0;text-transform:uppercase}
+h2{font-size:clamp(36px,6vw,64px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);background:none;color:var(--ink);font-size:16px;cursor:pointer;font-family:inherit}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.white{background:var(--white);color:#0a0a0b}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn svg{width:20px;height:20px;fill:currentColor}
+section{padding:88px 0}
+.kicker{color:var(--red);font-weight:600;margin:0 0 10px}
+.rv{opacity:0;transform:translateY(48px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,border-color .4s;background:rgba(10,10,11,0);border-bottom:1px solid transparent}
+nav.solid{background:rgba(10,10,11,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:"Barlow Condensed";font-weight:800;font-size:26px;letter-spacing:.5px;text-decoration:none}
+.logo b{color:var(--red)}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--mut);font-weight:500}
+nav ul a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:0 18px}
+@media(max-width:760px){nav ul{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#inicio">DLIRIO <b>DLUXE</b></a>
+  <ul><li><a href="#musica">Música</a></li><li><a href="#videos">Videos</a></li><li><a href="#galeria">Galería</a></li><li><a href="#seguir">Seguir</a></li></ul>
+  <a class="btn red" href="#apoyar">Apoyar</a>
+</div></nav>
+
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:0 0 64px;overflow:hidden;background:#1b1c1f}
+.hbg{position:absolute;inset:0;background:url(img/hero.jpg) center 30%/cover no-repeat;transform:scale(calc(1.08 + var(--p,0)*.25));filter:brightness(calc(1 - var(--p,0)*.6));will-change:transform;animation:hin 2.2s cubic-bezier(.2,.7,.2,1)}
+@keyframes hin{from{transform:scale(1.3);opacity:0}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.15) 30%,rgba(10,10,11,.92) 88%,var(--bg))}
+.hero .wrap{position:relative;z-index:1;width:100%;transform:translateY(calc(var(--p,0)*-120px));opacity:calc(1 - var(--p,0)*1.6)}
+.hero h1{font-size:clamp(64px,14vw,180px);letter-spacing:-1px}
+.hero h1 span{color:var(--red)}
+.hero p{max-width:540px;font-size:18px;color:#dedbd5;margin:12px 0 26px}
+.hero .wrap>*{animation:up 1.2s cubic-bezier(.2,.7,.2,1) both}
+.hero .wrap>:nth-child(2){animation-delay:.15s}.hero .wrap>:nth-child(3){animation-delay:.3s}.hero .wrap>:nth-child(4){animation-delay:.45s}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:700px){.hbg{background-image:url(img/sombrero.jpg);background-position:center top}}
+</style>
+<header class="hero" id="inicio"><div class="hbg"></div><div class="wrap">
+  <p class="kicker">Artista · Santiago, Chile</p>
+  <h1>Dlirio <span>Dluxe</span></h1>
+  <p>Música con estilo propio, sin moldes. Dale play, síguelo en tus plataformas y sé parte de lo que viene.</p>
+  <div class="cta">
+    <a class="btn red" href="https://open.spotify.com/artist/5u5yCGZCytzbkx25wreB6F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Escuchar en Spotify</a>
+    <a class="btn" href="#apoyar">Apoyar al artista</a>
+  </div>
+</div></header>
+
+<style>
+.words{height:260vh;position:relative}
+.words .st{position:sticky;top:0;height:100svh;display:flex;align-items:center}
+.words p{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(44px,8.5vw,120px);line-height:1;margin:0;max-width:1100px}
+.words span{color:#2c2c30;transition:color .35s}
+.words span.on{color:var(--ink)}
+.words span.r.on{color:var(--red)}
+.zoom{height:240vh;position:relative}
+.zoom .st{position:sticky;top:0;height:100svh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.zoom .frame{position:relative;width:calc(48% + var(--z,0)*52%);height:calc(56% + var(--z,0)*44%);border-radius:calc(28px - var(--z,0)*28px);overflow:hidden;will-change:width,height}
+.zoom img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(calc(1.25 - var(--z,0)*.25))}
+.zoom .cap{position:absolute;inset:auto 0 0;padding:40px 5vw;background:linear-gradient(transparent,rgba(0,0,0,.85));opacity:calc(var(--z,0)*2 - 1);transform:translateY(calc((1 - var(--z,0))*40px))}
+.zoom .cap h2{font-size:clamp(40px,7vw,96px)}
+.zoom .cap p{margin:8px 0 0;color:#dedbd5;max-width:520px}
+@media(max-width:700px){.zoom .frame{width:calc(78% + var(--z,0)*22%);height:calc(50% + var(--z,0)*50%)}}
+</style>
+<section class="words" id="manifiesto" aria-label="Manifiesto"><div class="st"><div class="wrap"><p id="wtext"><span>Música</span> <span>con</span> <span class="r">estilo</span> <span>propio.</span> <span>Sin</span> <span>moldes.</span> <span>Sin</span> <span>miedo.</span> <span>Puro</span> <span class="r">delirio.</span></p></div></div></section>
+
+<section class="zoom" id="zoom" style="padding:0"><div class="st"><div class="frame">
+  <img src="img/graffiti.jpg" alt="Dlirio Dluxe frente a un muro con graffiti de su nombre">
+  <div class="cap"><h2>Dlirio Dluxe</h2><p>Calle, estudio y escenario. Un artista que se reinventa en cada lanzamiento.</p></div>
+</div></div></section>
+
+<style>
+.music{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.music img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.music p.lead{color:var(--mut);max-width:520px;margin:16px 0 24px}
+.embed{border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.embed iframe{display:block;width:100%;border:0}
+.alt{font-size:14px;color:var(--mut);margin-top:10px}
+@media(max-width:860px){.music{grid-template-columns:minmax(0,1fr)}.music img{max-height:420px}}
+</style>
+<section id="musica"><div class="wrap music">
+  <img class="rv" src="img/retro.jpg" alt="Dlirio Dluxe con afro y traje morado en ambiente retro de neón">
+  <div>
+    <p class="kicker rv">Escúchalo ahora</p>
+    <h2 class="rv" style="--d:.1s">Su música</h2>
+    <p class="lead rv" style="--d:.2s">Todos sus lanzamientos en un solo lugar. Síguelo en Spotify para enterarte primero de cada estreno.</p>
+    <div class="embed rv" style="--d:.3s"><iframe src="https://open.spotify.com/embed/artist/5u5yCGZCytzbkx25wreB6F?utm_source=generator&theme=0" height="420" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Reproductor de Spotify de Dlirio Dluxe"></iframe></div>
+    <p class="alt">¿No carga el reproductor? <a href="https://open.spotify.com/artist/5u5yCGZCytzbkx25wreB6F" target="_blank" rel="noopener">Ábrelo directo en Spotify</a>.</p>
+  </div>
+</div></section>
+
+<style>
+#videos{background:#f5f3ef;color:#0a0a0b}
+#videos .kicker{color:var(--red)}
+.vhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}
+.vframe{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#111}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#videos .btn{border-color:#0a0a0b;color:#0a0a0b}
+#videos .btn.red{border-color:var(--red);color:#fff}
+</style>
+<section id="videos"><div class="wrap">
+  <div class="vhead">
+    <div class="rv"><p class="kicker">En YouTube</p><h2>Videos</h2></div>
+    <div class="cta">
+      <a class="btn red" href="https://www.youtube.com/@dliriodluxe?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.8 3.1z"/></svg>Suscribirse</a>
+      <a class="btn" href="https://www.youtube.com/@dliriodluxe/videos" target="_blank" rel="noopener">Ver canal</a>
+    </div>
+  </div>
+  <div class="vframe rv" style="--d:.15s"><iframe src="https://www.youtube.com/embed/videoseries?list=UUPA_VFTydMzwsYInX-FTKYg" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="Videos de Dlirio Dluxe en YouTube"></iframe></div>
+</div></section>
+
+<style>
+.ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.gal figure{flex:none;margin:0;scroll-snap-align:start;height:min(62vh,520px)}
+.gal img{height:100%;width:auto;display:block;border-radius:6px;cursor:zoom-in;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.gal figure{overflow:hidden;border-radius:6px}.gal img:hover{transform:scale(1.04)}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:4px}
+.lb button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#000;font-size:22px;cursor:pointer}
+</style>
+<section id="galeria"><div class="wrap">
+  <div class="ghead">
+    <div class="rv"><p class="kicker">Sesiones</p><h2>Galería</h2></div>
+    <div class="arrows"><button id="prev" aria-label="Foto anterior">←</button><button id="next" aria-label="Foto siguiente">→</button></div>
+  </div>
+  <div class="gal rv" style="--d:.15s" id="gal" tabindex="0" aria-label="Galería de fotos"></div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-label="Foto ampliada"><img id="lbimg" alt=""><button id="lbx" aria-label="Cerrar">✕</button></div>
+</section>
+
+<style>
+#seguir{border-top:1px solid var(--line)}
+.socials{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:32px}
+.soc{display:flex;align-items:center;gap:16px;padding:22px;border-radius:12px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
+.soc:hover{border-color:var(--red);transform:translateY(-2px)}
+.soc svg{width:40px;height:40px;flex:none}
+.soc b{display:block;font-size:18px}
+.soc span{color:var(--mut);font-size:14px}
+</style>
+<section id="seguir"><div class="wrap">
+  <p class="kicker rv">No te pierdas nada</p>
+  <h2 class="rv" style="--d:.1s">Síguelo</h2>
+  <div class="socials">
+    <a class="soc rv" style="--d:.1s" href="https://open.spotify.com/artist/5u5yCGZCytzbkx25wreB6F" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1ed760"/><path d="M17.3 16.6c-.2.3-.6.4-.9.2-2.5-1.5-5.6-1.9-9.3-1-.4.1-.7-.1-.8-.5s.1-.7.5-.8c4-.9 7.5-.5 10.3 1.2.3.2.4.6.2.9zm1.3-2.9c-.3.4-.8.5-1.1.3-2.8-1.7-7.1-2.2-10.4-1.2-.4.1-.9-.1-1-.5s.1-.9.5-1c3.8-1.2 8.5-.6 11.8 1.4.3.2.4.7.2 1zm.1-3C15.3 8.7 9.7 8.5 6.4 9.5c-.5.2-1.1-.1-1.2-.6s.1-1.1.6-1.2c3.8-1.1 10-.9 13.9 1.4.5.3.6.9.4 1.3-.3.5-.9.6-1.4.3z" fill="#000"/></svg>
+      <div><b>Spotify</b><span>Seguir al artista</span></div>
+    </a>
+    <a class="soc rv" style="--d:.2s" href="https://www.youtube.com/@dliriodluxe?sub_confirmation=1" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#ff0033"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>
+      <div><b>YouTube</b><span>@dliriodluxe · Suscribirse</span></div>
+    </a>
+    <a class="soc rv" style="--d:.3s" href="#apoyar">
+      <svg viewBox="0 0 24 24"><rect width="24" height="24" rx="12" fill="#d4142a"/><path d="M12 18s-6-3.6-6-7.6A3.4 3.4 0 0 1 12 8.3a3.4 3.4 0 0 1 6 2.1C18 14.4 12 18 12 18z" fill="#fff"/></svg>
+      <div><b>Apoyo directo</b><span>Haz una donación</span></div>
+    </a>
+  </div>
+</div></section>
+
+<style>
+#apoyar{background:var(--red);color:#fff}
+.don{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.don p.lead{font-size:18px;max-width:500px;margin:16px 0 0;color:#ffe9ec}
+.box{background:#0a0a0b;color:var(--ink);border-radius:16px;padding:28px}
+.box h3{font-size:28px;margin-bottom:16px}
+.amts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.amts button{min-height:52px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:600 16px Inter,sans-serif;cursor:pointer}
+.amts button[aria-pressed=true]{border-color:var(--red);background:#2a0a0f}
+.other{margin-top:12px;display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:0 14px}
+.other input{flex:1;min-height:48px;background:none;border:0;color:var(--ink);font:16px Inter,sans-serif;outline:none}
+.methods{display:grid;gap:10px;margin-top:18px}
+.methods .btn{width:100%}
+.note{font-size:13px;color:var(--mut);margin:14px 0 0}
+@media(max-width:860px){.don{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.amts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="apoyar"><div class="wrap don">
+  <div class="rv">
+    <p class="kicker" style="color:#fff;opacity:.85">Apoya la música independiente</p>
+    <h2>Súmate al delirio</h2>
+    <p class="lead">Cada aporte se convierte en estudio, producción, videos y nuevos lanzamientos. Si su música te mueve, ayúdalo a seguir creando.</p>
+  </div>
+  <div class="box rv" style="--d:.2s">
+    <h3>Haz una donación</h3>
+    <div class="amts" id="amts"></div>
+    <label class="other"><span>$</span><input id="amt" type="number" min="500" step="500" inputmode="numeric" placeholder="Otro monto (CLP)" aria-label="Otro monto en pesos chilenos"></label>
+    <div class="methods" id="methods"></div>
+    <p class="note" id="note"></p>
+  </div>
+</div></section>
+
+<style>
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<footer><div class="wrap">
+  <span class="logo" style="color:var(--ink)">DLIRIO <b>DLUXE</b></span>
+  <span>© <span id="yr"></span> Dlirio Dluxe · Todos los derechos reservados</span>
+</div></footer>
+
+<script>
+{
+/* ===== CONFIGURACIÓN DE DONACIONES: reemplaza estos enlaces por los reales ===== */
+const DONAR = [
+  {nombre:"Donar con Mercado Pago", url:"", clase:"btn white"},
+  {nombre:"Donar con PayPal",       url:"", clase:"btn"},
+  {nombre:"Invitar un café en Ko-fi", url:"", clase:"btn"}
+];
+const MONTOS = [2000, 5000, 10000, 20000];
+const FOTOS = ["sombrero","graffiti","afro","blanco","estudio2","foco2","espejos","cargo","piso","estudio","piso2","guitarra","foco"];
+
+const fmt = n => "$" + Number(n).toLocaleString("es-CL");
+const amts = document.getElementById("amts"), amt = document.getElementById("amt");
+amts.innerHTML = MONTOS.map((m,i)=>`<button type="button" data-v="${m}" aria-pressed="${i===1}">${fmt(m)}</button>`).join("");
+let monto = MONTOS[1];
+amts.addEventListener("click", e => {
+  const b = e.target.closest("button"); if(!b) return;
+  monto = +b.dataset.v; amt.value = "";
+  amts.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x===b));
+  render();
+});
+amt.addEventListener("input", () => {
+  monto = +amt.value || 0;
+  amts.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", false));
+  render();
+});
+function render(){
+  const activos = DONAR.filter(d => d.url);
+  document.getElementById("methods").innerHTML = DONAR.map(d => d.url
+    ? `<a class="${d.clase}" href="${d.url}" target="_blank" rel="noopener">${d.nombre}${monto?" · "+fmt(monto):""}</a>`
+    : `<span class="${d.clase}" style="opacity:.45;cursor:not-allowed">${d.nombre} · pronto</span>`).join("");
+  document.getElementById("note").textContent = activos.length
+    ? "Serás redirigido a una plataforma de pago segura. ¡Gracias por tu apoyo!"
+    : "Los medios de donación se activarán muy pronto.";
+}
+render();
+
+const gal = document.getElementById("gal");
+gal.innerHTML = FOTOS.map(f => `<figure><img src="img/${f}.jpg" alt="Dlirio Dluxe — sesión de fotos" loading="lazy"></figure>`).join("");
+const step = d => gal.scrollBy({left: d * gal.clientWidth * 0.7, behavior:"smooth"});
+document.getElementById("prev").onclick = () => step(-1);
+document.getElementById("next").onclick = () => step(1);
+gal.addEventListener("keydown", e => { if(e.key==="ArrowRight") step(1); if(e.key==="ArrowLeft") step(-1); });
+
+const lb = document.getElementById("lb"), lbimg = document.getElementById("lbimg");
+gal.addEventListener("click", e => { if(e.target.tagName==="IMG"){ lbimg.src = e.target.src; lb.classList.add("on"); } });
+const cerrar = () => lb.classList.remove("on");
+document.getElementById("lbx").onclick = cerrar;
+lb.addEventListener("click", e => { if(e.target===lb) cerrar(); });
+document.addEventListener("keydown", e => { if(e.key==="Escape") cerrar(); });
+
+
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.15, rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+
+const hero = document.getElementById("inicio"), nav = document.querySelector("nav");
+const words = document.getElementById("manifiesto"), ws = [...document.querySelectorAll("#wtext span")];
+const zoom = document.getElementById("zoom");
+const clamp = v => Math.min(1, Math.max(0, v));
+const prog = el => { const r = el.getBoundingClientRect(); return clamp(-r.top / (r.height - innerHeight)); };
+let tick = false;
+function frame(){
+  tick = false;
+  const h = innerHeight;
+  hero.style.setProperty("--p", clamp(scrollY / h).toFixed(3));
+  nav.classList.toggle("solid", scrollY > h * .6);
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const wp = prog(words);
+  ws.forEach((w,i) => w.classList.toggle("on", wp * 1.15 > (i + .5) / ws.length));
+  zoom.style.setProperty("--z", clamp(prog(zoom) * 1.4).toFixed(3));
+}
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){ ws.forEach(w=>w.classList.add("on")); zoom.style.setProperty("--z",1); }
+const onScroll = () => { if(!tick){ tick = true; requestAnimationFrame(frame); } };
+addEventListener("scroll", onScroll, {passive:true});
+addEventListener("resize", onScroll);
+frame();
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
